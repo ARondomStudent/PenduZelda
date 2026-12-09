@@ -15,13 +15,13 @@ public class GameControllerScript : MonoBehaviour
     private const int MaxErrors = 6;
     private const string WordToFind = "HYLIA";
     private char[] _guessingWord;
-    private const char HiddingCharacter = '_';
+    private const char HidingCharacter = '_';
     private int _attemptsLeftCount;
     private string _usedLettersList; 
     
     private void InitializeGame()
     {
-        _guessingWord = new string(HiddingCharacter, WordToFind.Length).ToCharArray();
+        _guessingWord = new string(HidingCharacter, WordToFind.Length).ToCharArray();
         hiddenWord.text = new string(_guessingWord);
 
         usedLetters.text = "";
