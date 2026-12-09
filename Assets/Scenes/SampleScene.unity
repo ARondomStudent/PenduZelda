@@ -214,6 +214,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 6
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -350,6 +351,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 12
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -866,7 +868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ComponentVersion: 2
+  m_ComponentVersion: 3
   m_LightType: 4
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
@@ -1091,6 +1093,7 @@ MonoBehaviour:
   m_VerticalAlignment: 1024
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -1216,7 +1219,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1136953034}
-  - component: {fileID: 1136953033}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -1224,33 +1226,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1136953033
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1136953032}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f2cf6ac9a501c4305bb75f902d3470fa, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  hiddenWord: {fileID: 1478225330}
-  letterInput: {fileID: 529573924}
-  usedLetters: {fileID: 909979145}
-  attemptsLeft: {fileID: 197971751}
-  submitButton: {fileID: 1799192686}
-  hangmanImage: {fileID: 715210248}
-  hangmanStates:
-  - {fileID: -968433176464031124, guid: f3c3893b31c98421caa67da7c124db53, type: 3}
-  - {fileID: 2964051208838896795, guid: 87997b4c6203d489bb90b93689ab99dc, type: 3}
-  - {fileID: -2133824364045219908, guid: 5959c934bb2b44eca8c0d98c20855531, type: 3}
-  - {fileID: -3097671033901601695, guid: ecab2f3d3bcfc4a8ea0112d6b67f7cff, type: 3}
-  - {fileID: 115691272220259572, guid: 911601aa245844afe864576055e185f2, type: 3}
-  - {fileID: 5705202679651737339, guid: 0a98341b1c4b34c79ac3655651a4d406, type: 3}
-  - {fileID: 5709773596692785951, guid: 419efb7be90864210a4056bcf37afe6b, type: 3}
-  attemptsLeftLabel: 'Tentatives restantes : '
 --- !u!4 &1136953034
 Transform:
   m_ObjectHideFlags: 0
@@ -1384,6 +1359,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -1520,6 +1496,7 @@ MonoBehaviour:
   m_VerticalAlignment: 1024
   m_textAlignment: 65535
   m_characterSpacing: 32
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -1656,6 +1633,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -1780,7 +1758,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1136953033}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: GameController, Assembly-CSharp
         m_MethodName: CheckLetterFromInput
         m_Mode: 1
