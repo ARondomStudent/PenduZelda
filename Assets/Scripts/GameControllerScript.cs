@@ -31,6 +31,8 @@ public class GameControllerScript : MonoBehaviour
         _usedLettersList = "";
         usedLetters.text = _usedLettersList;
         
+        submitButton.onClick.AddListener(CheckLetterFromInput);
+        
         EmptyLetterInput();
     }
 
@@ -43,12 +45,48 @@ public class GameControllerScript : MonoBehaviour
 
     private void CheckLetterFromInput()
     {
-        
+        if (ValidateInput())
+        {
+           if ( WordToFind.Contains(letterInput.text) )
+           {
+               for (int i = 0; i < WordToFind.Length; i++)
+               {
+                   if (WordToFind[i] == letterInput.text[0])
+                   {
+                       _guessingWord[i] = letterInput.text[0];
+                   }
+                   else
+                   {
+                       _guessingWord[i] = hiddenWord.text[i];
+                   }
+               }
+               hiddenWord.text = new string(_guessingWord);
+               Debug.Log(letterInput.text[0]);
+               Debug.Log(hiddenWord.text);
+           }
+           else
+           {
+               _usedLettersList += letterInput.text;
+               usedLetters.text = _usedLettersList;
+               _attemptsLeftCount--;
+               //if ...
+               attemptsLeft.text = attemptsLeftLabel + _attemptsLeftCount.ToString();
+               Debug.Log(_usedLettersList);
+           }
+        }
+        EmptyLetterInput();
     }
 
-    private void ValidateInput()
+    private bool ValidateInput()
     {
-        
+        if ( letterInput.text.Length == 1 && !_usedLettersList.Contains(letterInput.text) )
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 
     private void CheckGameOver()
@@ -56,15 +94,9 @@ public class GameControllerScript : MonoBehaviour
         
     }
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         InitializeGame();
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    
 }
